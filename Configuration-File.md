@@ -14,10 +14,11 @@ The Mezzmo Folder Manager comes with a [sample configuration file](https://githu
 | 10                    | Backup copies to keep (0-10) of Mezzmo sync and imported data                                         |
 | No                    | Automatic sync on Mezzmo update with changes (Yes or Y to enable)                                   |
 
+<br>
 
 **Notes**
 
-* This tool does not modify the your Mezzmo database but it does read from it, please backup your Mezzmo database before using the Mezzmo Folder Manager
+* This tool does not modify your Mezzmo database when doing a sync. Please backup your Mezzmo database before using the Mezzmo Folder Manager
 * It is also highly suggested to run this tool with the Mezzmo server service stopped and the Mezzmo GUI shutdown to avoid any potential database contention.  When performing an update function you will be prompted to ensure they are stopped and shut down.
 
 
