@@ -26,7 +26,6 @@ The Mezzmo Folder Manager is a tool designed to help you manage the capabilities
 * Backup Mezzmo Folder Manager database
 * Native Python and Windows 64 exe formats
 
-<br>
 
 ## Installation and usage:
 
@@ -49,6 +48,13 @@ The Mezzmo Folder Manager is a tool designed to help you manage the capabilities
 
    
 ## Command line arguments:  (Limit 1 at a time)
+
+A limited set of commands can be passed via the command line to automate some operations.  Other functions are handled via menu driven activities.  The following commands can be passed in the form of:
+<br>
+
+mezzmo_folders.exe command
+
+
 <br>
 
 | Command        |                      Function                                                             |
