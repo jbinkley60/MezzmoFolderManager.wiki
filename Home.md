@@ -6,7 +6,8 @@
 
 [Mezzmo Windows](http://www.conceiva.com/products/mezzmo/default.asp) is a powerful and flexible media server that lets you stream all your media (videos, music and photos) to your devices and web inside your home and outside your home. Install it onto your PC or laptop and start streaming all your files in minutes!  
 
-The Mezzmo Folder Manager is a tool designed to help you manage the capabilities of Mezzmo.  This tool communicates with your Mezzmo server, maintains a listing of actors / actresses in Mezzmo (along with what movies / TV shows in which they appear), checks to see if Mezzmo has an image for them, tracks the last time the Mezzmo artwork Checker checked the status of the artwork and will fetch an image from TMDB / IMDB if none was found on Mezzmo.  The images are stored in the Mezzmo Artwork Checker IMDB and TMDB folders.  Once reviewed they can be copied to the Mezzmo server UserPoster folder and instantly become available to all Mezzmo clients. The [Mezzmo Kodi Addon](https://github.com/Conceiva/MezzmoKodiPlugin/wiki) will sync the image URLs on Mezzmo to all Kodi clients via the [background sync process](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#mezzmo-background-sync) for Kodi [native mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki#native-kodi-mode) operation. The Mezzmo Artwork Checker has a complete set of statistics to help manage large library, has detailed reporting / logging and many other features to maximize your viewing pleasure. 
+The Mezzmo Folder Manager is a tool designed to help you manage the capabilities of Mezzmo.  This tool communicates with your Mezzmo server, maintains a listing of folders and playlists in your Mezzmo library. It allows you to export them to a CSV file for easier viewing of your library.  You can make updates to your playlist and folder descriptions in bulk to the exported CSV file, then reimport them into Mezzmo Folder Manager and then update Mezzmo.  The Mezzmo Folder Manager keeps up to 10 copies of each Mezzmo sync and import to allow for quick viewing via the CSV export and quick updating in Mezzmo, in case you need to restore back to a certain point.  Additional features will be added as this utility matures.
+
 
 
 ***
@@ -39,7 +40,7 @@ The Mezzmo Folder Manager is a tool designed to help you manage the capabilities
    All commands are also available from the Mezzmo Folder Manager menu   
 -  Recommended usage sequence is:
    - mezzmo_folders.exe
-   - From Mezzmo Folder Manager menu:
+   - Then from Mezzmo Folder Manager menu:
    - sync
    - backup
    - export
