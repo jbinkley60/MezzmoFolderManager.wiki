@@ -1,4 +1,4 @@
-Last updated October 12, 2024
+Last updated October 30, 2024
 
 The Mezzmo Folder Manager is mostly menu driven with only a small number of command line options.  Below are the current supported commands and what each one does, along with a suggested use process.
 
