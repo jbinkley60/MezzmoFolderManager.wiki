@@ -58,10 +58,11 @@ mezzmo_folders.exe command
 
 <br>
 
-| Command        |                      Function                                                             |
+|   Command      |                                    Function                                               |
 |----------------|-------------------------------------------------------------------------------------------|
+|                |  Providing no arguments runs the folder manager normally and brings up the main menu      |
 | sync	         |  Syncs Mezzmo folders and playlists to the Mezzmo Folder Manager database with timestamp. |
-| backup         |  Creates a time stamped file name backup of the Mezzmo Folder Manager database            | 
+| backup         |  Creates a time stamped file name backup of the Mezzmo Folder Manager database            |
 | help           |  Mezzmo Folder Manager help                                                               |
 
 
