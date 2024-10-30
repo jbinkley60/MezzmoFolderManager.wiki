@@ -11,7 +11,7 @@ The Mezzmo Folder Manager has a small set of commands to operate the tool and pr
 
 |   Command      |                                    Function                                               |
 |----------------|-------------------------------------------------------------------------------------------|
-|                |  Providing no arguments runs the folder manager normally and brings up the main menu      |
+|                |  Providing no arguments runs the folder manager normally and bringing up the main menu    |
 | sync	         |  Syncs Mezzmo folders and playlists to the Mezzmo Folder Manager database with timestamp. |
 | backup         |  Creates a time stamped file name backup of the Mezzmo Folder Manager database            |
 | help           |  Mezzmo Folder Manager help                                                               |
