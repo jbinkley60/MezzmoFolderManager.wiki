@@ -6,7 +6,7 @@ There is a lot of information in this Wiki and it may feel a bit daunting to get
 
 ### How to begin 
 
-**Before starting:  While the Mezzmo Folder Manager does its utmost not to interfere with any of your current Mezzmo library database data, it is highly suggested to do a [Mezzmo backup](http://www.mezzmo.com/wiki/doku.php?id=backup_restore_mezzmo_database) before starting and each time you run the tool to make updates..**
+**Before starting:  While the Mezzmo Folder Manager does its utmost not to interfere with any of your current Mezzmo library database data, it is highly suggested to do a [Mezzmo backup](http://www.mezzmo.com/wiki/doku.php?id=backup_restore_mezzmo_database) before running the tool to make updates.. If you are just doing a sync or CSV export then a backup should not be necessary**
 
 <br>
 
