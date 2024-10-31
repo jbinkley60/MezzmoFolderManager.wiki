@@ -39,7 +39,48 @@ The Sync menu option tells the Mezzmo Folder Manager to connect to your Mezzmo d
 
 ![sync1](https://github.com/user-attachments/assets/8f6ae4f1-0374-48ef-8bf0-7672f84b84aa)
 
+<br>
+
+***
+
+
+### Update
+
+The Update menu option is for updating / restoring data in your playlist / folder tables.  For updates you first need to import the updated CSV file into Mezzmo Folder Manager and then issue the Update command from the menu. N**ote that currently only folder and playlist descriptions will be updated in your Mezzmo database**.  Future versions of the Mezzmo Folder Manager may support updating additional fields in your Mezzmo database.
+
+When you select the Update option from the main menu you will be prompted to select what you want to restore and from where.  You can update folders and playlists separately, as well as select whether you are restoring from a Mezzmo sync or a CSV user import.  
+
+![update1](https://github.com/user-attachments/assets/39f6bced-dfec-49c5-ad67-4acf0f405c7e)
+
+Once you make your selection you will see a list of timestamped data to choose from.  Remember that the Mezzmo Folder Manager can keep up to 10 timestamped copies of your data.  In this case I chose option 1, a folder sync from Mezzmo.  
+
+![update2](https://github.com/user-attachments/assets/ce5e910b-d406-473c-a6ca-67eeb45ea33d)
+
+Once I select the timestamped data I want to use to update Mezzmo I will be prompted to ensure that the Mezzmo server service and GUI have been stopped.  If not, the Mezzmo Folder Manager will not be able to update the database.  Updates cannot occur while Mezzmo is running.  If you are unsure about what is in a timestamped dataset use the [CSV export feature](https://github.com/jbinkley60/MezzmoFolderManager/wiki/CSV-Data-Export-%E2%80%90-Import#csv-data-export) to review the data prior to updating Mezzmo.  **It is also highly recommended to do a Mezzmo backup prior to performing an update with Mezzmo Folder Manager.**
+
+![update3](https://github.com/user-attachments/assets/b6b1128c-19c4-4ea0-b340-22ac27b9202e)
+
+If you select N or No you will be returned to the Mezzmo Folder Manager main menu. Answering Y or Yes will update Mezzmo from the timestamped data selected and you will see the results of the update activity.  The Mezmo Folder Manager will only update entries in your Mezzmo database where the Mezzmo database entry is different than the data you selected to use for the update.  In this case I had not made any folder or description changes so there were no updates. 
+ 
+![update4](https://github.com/user-attachments/assets/058d1e62-cac9-4072-b3f7-3fffb847baef)
+
+In this example I updated the Descriptions for a TV series and its seasons.  A screen output is provided for each change and a summary.  This information is also written to the logfile.  lastly, if automatic sync is enabled in the config file a sync will be initiated when an update with changes happens.  This ensures that the Mezzmo Folder Manager has the latest Mezzmo updates available.
+
+![update5](https://github.com/user-attachments/assets/116b4a2b-69dc-4c4e-bbcf-814fcc868a77)
+
+
+ 
+
+
+
+ 
+
+<br>
+<br>
+<br>
 
   
+
+   
 
 
