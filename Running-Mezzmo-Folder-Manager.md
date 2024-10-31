@@ -64,7 +64,7 @@ If you select N or No you will be returned to the Mezzmo Folder Manager main men
  
 ![update4](https://github.com/user-attachments/assets/058d1e62-cac9-4072-b3f7-3fffb847baef)
 
-In this example I updated the Descriptions for a TV series and its seasons.  A screen output is provided for each change and a summary.  This information is also written to the logfile.  lastly, if automatic sync is enabled in the config file a sync will be initiated when an update with changes happens.  This ensures that the Mezzmo Folder Manager has the latest Mezzmo updates available.
+In this example I updated the Descriptions for a TV series and its seasons.  A screen output is provided for each change and a summary.  This information is also written to the logfile.  Lastly, if automatic sync is enabled in the config file a sync will be initiated when an update with changes happens.  This ensures that the Mezzmo Folder Manager has the latest Mezzmo updates available.
 
 ![update5](https://github.com/user-attachments/assets/116b4a2b-69dc-4c4e-bbcf-814fcc868a77)
 
