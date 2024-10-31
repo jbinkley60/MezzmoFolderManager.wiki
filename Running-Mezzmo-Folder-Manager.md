@@ -68,9 +68,50 @@ In this example I updated the Descriptions for a TV series and its seasons.  A s
 
 ![update5](https://github.com/user-attachments/assets/116b4a2b-69dc-4c4e-bbcf-814fcc868a77)
 
+<br>
 
- 
+***
 
+### Export
+
+The Export option provides the ability to export any of the timestamped folder or playlist datasets either from a sync or user import.  This is a very handy feature to allow viewing of your Mezzmo database with the use of spreadsheet tools like Excel and similar.  You can quickly perform filters on various columns to see what changes, if any, need to be made.  
+
+A [separate wiki page](https://github.com/jbinkley60/MezzmoFolderManager/wiki/CSV-Data-Export-%E2%80%90-Import#csv-data-export) is provided with more details on how to use the CSV export feature.
+
+<br>
+
+***
+  
+### Import
+
+The Import option is a powerful function, coupled with the Update feature, which provides an ability to make bulk changes to your Mezzmo playlist or folder information.  You are unlikely to utilize the import feature very often but it can be very handy if you need to make bulk changes.  You first import the updated CSV export file and then perform an Update.
+
+Note that the Import option searches the import folder to find files to import.  My recommended order of operation, if you do plan to make bulk updates, is:
+
+- First do a sync to get the latest Mezzmo data <br>
+- Next a CSV export of that sync data <br>
+- Copy the exported CSV file from the export to the import folder <br>
+- Update the CSV file in the import folder with the change you wish t make <br>
+- Import the modified CSV file into the Mezzmo Folder Manager <br>
+- Update Mezzmo using the imported data <br>
+
+These steps may seem overly complicated but they are there for safety reasons and typically you would only use them for mass bulk changes.  Otherwise it might be easier to make simple changes from the Mezzmo GUI.
+
+
+A [separate wiki page](https://github.com/jbinkley60/MezzmoFolderManager/wiki/CSV-Data-Export-%E2%80%90-Import#csv-data-import) is provided with more details on how to use the CSV import feature.
+
+<br>
+
+***
+  
+### Backup 
+
+The Mezzmo Folder Manager offers a backup feature to keep copies of its database.  You are unlikely to use this option very often and it does nothing to Mezzmo.  It simply makes a timestamped backup copy of your Mezzmo Folder Manager database and places it in the backups folder.
+
+
+![backup1](https://github.com/user-attachments/assets/c27ef01e-9638-4e13-bc5d-2a8a695c5a5e)
+
+If for some reason you ever need to restore from a backup, you would simply copy the backup database file from the backups folder to the main folder where Mezzmo Folder Manager runs and rename the file back to mezzmo_folders.db (basically just removing the date / time stamp in the file name).  Again, it is highly unlikely you will ever need to do this.
 
 
  
