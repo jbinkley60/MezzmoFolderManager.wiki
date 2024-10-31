@@ -38,7 +38,7 @@ The file format is identical for either a folder or playlist export however some
 | var4                  | Future use                                                                                 |
 
 
-While these CSV export can provide a lot of data the fields you are most likely interested in are:
+While these CSV exports can provide a lot of data the fields you are most likely interested in are:
 
 SubWatchFolderPath <br>
 Description <br>
