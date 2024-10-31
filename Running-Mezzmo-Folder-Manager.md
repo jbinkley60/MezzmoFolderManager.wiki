@@ -91,7 +91,7 @@ Note that the Import option searches the import folder to find files to import. 
 - First do a sync to get the latest Mezzmo data <br>
 - Next a CSV export of that sync data <br>
 - Copy the exported CSV file from the export to the import folder <br>
-- Update the CSV file in the import folder with the change you wish t make <br>
+- Update the CSV file in the import folder with the change you wish to make <br>
 - Import the modified CSV file into the Mezzmo Folder Manager <br>
 - Update Mezzmo using the imported data <br>
 
